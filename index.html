@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You Ammu❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <!-- INTRO -->
+    <div id="intro">
+        <h1>Happy Valentine’s Day 💖</h1>
+        <h2 id="name">For My Special One</h2>
+
+        <button onclick="playMusic()">🎶 Play Music</button>
+        <button onclick="startQuiz()">💌 Start Quiz</button>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quiz" class="hidden">
+        <h2>Little Love Quiz About Us 💕</h2>
+        <p id="timer">Time Left: 30s</p>
+
+        <div class="question">
+            <p>1. What makes me smile the most?</p>
+            <button onclick="answer(true)">You 🫵❤️</button>
+            <button onclick="answer(false)">Chocolate 🍫</button>
+        </div>
+
+        <div class="question hidden">
+            <p>2. Our favorite vibe?</p>
+            <button onclick="answer(true)"> Fight 🐦🤬</button>
+            <button onclick="answer(false)">Silence 🤫</button>
+        </div>
+
+        <div class="question hidden">
+            <p>3. What are you to me?</p>
+            <button onclick="answer(true)">Everything ❤️</button>
+            <button onclick="answer(false)">Just a friend 🧍‍♂️🤝</button>
+        </div>
+
+        <div class="question hidden">
+            <p>4. Our favorite bike?</p>
+            <button onclick="answer(true)">Royal Enfield 🏍️</button>
+            <button onclick="answer(false)">R15 V3 🏍️</button>
+        </div>
+    </div>
+
+    <!-- HIDDEN MESSAGE -->
+    <div id="final" class="hidden">
+        <h1>💖 You Did It My Girl💖</h1>
+        <p>
+            You are not just special,  
+            you are my favorite feeling,  
+            my safe place,  
+            No matter where life takes us, a part of my heart will always walk with you ❤️
+
+            
+            my forever Valentine ❤️
+        </p>
+        <div class="heart">❤️</div>
+    </div>
+
+</div>
+
+<audio id="music" src="song.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
